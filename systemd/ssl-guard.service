@@ -1,0 +1,8 @@
+[Unit]
+Description=ssl-guard TLS & Security Header Audit
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /opt/ssl-guard/ssl_guard.py --config /etc/ssl-guard/domains.json

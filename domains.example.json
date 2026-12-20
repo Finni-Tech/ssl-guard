@@ -1,0 +1,9 @@
+{
+  "warn_days": 14,
+  "min_grade": "C",
+  "discord_webhook_url": "https://discord.com/api/webhooks/DEINE_ID/DEIN_TOKEN",
+  "domains": [
+    "github.com",
+    "example.com"
+  ]
+}
